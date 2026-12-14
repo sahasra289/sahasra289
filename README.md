@@ -120,3 +120,17 @@ Uncomment and customize this section with your own repositories:
 
 - 💼 **LinkedIn:** [linkedin.com/in/sahasra289](https://www.linkedin.com/in/sahasra289/)
 - 🧑‍💻 **GitHub:** [github.com/sahasra289](https://github.com/sahasra289)
+
+---
+
+## 🐍 My Contribution Graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/sahasra289/sahasra289/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/sahasra289/sahasra289/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/sahasra289/sahasra289/output/github-contribution-grid-snake.svg" />
+</picture>
+
