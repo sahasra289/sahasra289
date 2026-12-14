@@ -20,3 +20,18 @@ I'm an enthusiastic aspiring technology professional passionate about learning a
 ### Socials
 
 <p align="left"> <a href="https://www.github.com/sahasra289" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/Sahasra Boggula" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
+<a href="https://www.github.com/sahasra289" target="_blank" rel="noreferrer"><img
+src="https://img.shields.io/github/followers/sahasra289?logo=github&style=for-the-badge&color=84cc16&labelColor=ffffff" /></a>
+### Badges
+
+<b>My GitHub Stats</b>
+
+<a href="http://www.github.com/sahasra289"><img src="https://github-readme-stats.vercel.app/api?username=sahasra289&show_icons=true&hide=&count_private=true&title_color=f97316&text_color=ffffff&icon_color=84cc16&bg_color=ffffff&hide_border=true&show_icons=true" alt="sahasra289's GitHub stats" /></a>
+
+<a href="http://www.github.com/sahasra289"><img src="https://github-readme-streak-stats.herokuapp.com/?user=sahasra289&stroke=ffffff&background=ffffff&ring=f97316&fire=f97316&currStreakNum=ffffff&currStreakLabel=f97316&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+
+<a href="https://github.com/sahasra289" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahasra289&langs_count=10&title_color=f97316&text_color=ffffff&icon_color=84cc16&bg_color=ffffff&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+
+<b>Top Repositories</b>
+
+<div width="100%" align="center"></div><br /><br /><br /><br /><br /><br /><br />
