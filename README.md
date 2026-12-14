@@ -88,7 +88,7 @@ Uncomment and customize this section with your own repositories:
   - Reports essential telemetry including **Flight Name / Callsign**, **Aircraft / Flight Type**, **Departure (Starting) Time**, and **Landing Time**.
   - Built with clean API parsing, automated event-driven dispatch, and reliable error handling.
 - **Tech & Concepts:** `Python` • `Telegram Bot API` • `REST APIs` • `JSON Parsing` • `Automated Messaging`
-- **Repository:** [🔗 View Source Code](https://github.com/sahasra289/FLIGHT_TRACER_REPO)
+- **Repository:** https://github.com/sahasra289/flight-tracker.git
 
 ---
 
@@ -100,7 +100,6 @@ Uncomment and customize this section with your own repositories:
   - **Actionable Solutions:** Provides targeted treatment recommendations, disease management steps, and preventive guidance.
   - **Weather-Condition Intelligence:** Incorporates local **weather conditions** (temperature, humidity, rainfall context) to deliver smarter, climate-aware crop advice.
 - **Tech & Concepts:** `Python` • `AI / Machine Learning` • `Computer Vision` • `Database-Driven Training` • `Weather API` • `SQL` • `HTML / CSS / JS`
-- **Repository:** [🔗 View Source Code](https://github.com/sahasra289/CROP_DISEASE_REPO)
 
 ---
 
@@ -114,7 +113,6 @@ Uncomment and customize this section with your own repositories:
   - **Smart Watering Integration:** Synchronized post-sowing irrigation immediately after seed placement.
   - **End-to-End Precision Control:** Unified embedded pipeline coordinating every stage from soil prep to watering.
 - **Tech & Concepts:** `IoT` • `Embedded C / Python` • `Sensors & Actuators` • `Control Logic` • `Precision Agriculture` • `Hardware-Software Integration`
-- **Repository:** [🔗 View Source Code](https://github.com/sahasra289/SEED_SOWING_REPO)
 
 ---
 
