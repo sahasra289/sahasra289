@@ -25,6 +25,11 @@ I'm **Boggula Sahasra**, a developer driven by **logical thinking**, **problem s
 - 💡 **Interests:** Software Development, Problem Solving, Data Structures & Algorithms, Web Development
 - 🛠️ **Approach:** Writing clean, readable, and logical code
 - 🌱 **Always Learning:** Exploring new ways to turn ideas into practical applications
+- Artificial Intelligence & Machine Learning (AI/ML)
+- Autonomous AI Agents & Intelligent Workflows
+- Cloud Computing & Scalable Architectures
+- Data Structures & Algorithms (DSA)
+- Full-Stack & Core Software Development
 
 ---
 
