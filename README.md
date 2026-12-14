@@ -78,6 +78,46 @@ Uncomment and customize this section with your own repositories:
 
 ---
 
+### 🚀 Featured Projects
+
+#### 1. ✈️ Flight Tracer — Real-Time Telegram Flight Notification Bot
+> **Automated Aviation Tracking & Event-Driven Messaging System**
+- **Problem & Objective:** Eliminates manual flight status checking by pushing real-time aviation updates directly to users via Telegram.
+- **Core Capabilities:**
+  - Integrates with the **Telegram Bot API** to send instant, structured flight alerts.
+  - Reports essential telemetry including **Flight Name / Callsign**, **Aircraft / Flight Type**, **Departure (Starting) Time**, and **Landing Time**.
+  - Built with clean API parsing, automated event-driven dispatch, and reliable error handling.
+- **Tech & Concepts:** `Python` • `Telegram Bot API` • `REST APIs` • `JSON Parsing` • `Automated Messaging`
+- **Repository:** [🔗 View Source Code](https://github.com/sahasra289/FLIGHT_TRACER_REPO)
+
+---
+
+#### 2. 🌿 Early Crop Disease Detection System — AI Vision & Weather-Aware Advisory
+> **Deep Learning Plant Pathology Diagnosis & Smart Agricultural Decision Support**
+- **Problem & Objective:** Helps detect crop diseases early before yield loss occurs, combining AI diagnostics with actionable remedies and environmental context.
+- **Core Capabilities:**
+  - **Image-Based Disease Classification:** Users upload crop/leaf images analyzed by **AI/ML models trained on curated agricultural disease databases**.
+  - **Actionable Solutions:** Provides targeted treatment recommendations, disease management steps, and preventive guidance.
+  - **Weather-Condition Intelligence:** Incorporates local **weather conditions** (temperature, humidity, rainfall context) to deliver smarter, climate-aware crop advice.
+- **Tech & Concepts:** `Python` • `AI / Machine Learning` • `Computer Vision` • `Database-Driven Training` • `Weather API` • `SQL` • `HTML / CSS / JS`
+- **Repository:** [🔗 View Source Code](https://github.com/sahasra289/CROP_DISEASE_REPO)
+
+---
+
+#### 3. 🌱 Automatic Seed Sowing System — End-to-End Precision IoT Agriculture
+> **Synchronized Hardware-Software Automation for Precision Farming**
+- **Problem & Objective:** Replaces labor-intensive, inconsistent manual sowing with a fully automated, end-to-end precision agricultural workflow.
+- **Core Capabilities:**
+  - **Soil Separation & Preparation:** Loosens and separates soil ahead of planting for optimal seedbed quality.
+  - **Dynamic Adjusting System:** Precision calibration for sowing depth, row spacing, and operational alignment.
+  - **Automated Seeding:** Controlled seed dispensing logic ensuring uniform placement with minimal wastage.
+  - **Smart Watering Integration:** Synchronized post-sowing irrigation immediately after seed placement.
+  - **End-to-End Precision Control:** Unified embedded pipeline coordinating every stage from soil prep to watering.
+- **Tech & Concepts:** `IoT` • `Embedded C / Python` • `Sensors & Actuators` • `Control Logic` • `Precision Agriculture` • `Hardware-Software Integration`
+- **Repository:** [🔗 View Source Code](https://github.com/sahasra289/SEED_SOWING_REPO)
+
+---
+
 ### 🤝 Connect With Me
 
 - 💼 **LinkedIn:** [linkedin.com/in/sahasra289](https://www.linkedin.com/in/sahasra289/)
