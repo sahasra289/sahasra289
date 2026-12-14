@@ -77,4 +77,3 @@ Uncomment and customize this section with your own repositories:
 
 - 💼 **LinkedIn:** [linkedin.com/in/sahasra289](https://www.linkedin.com/in/sahasra289/)
 - 🧑‍💻 **GitHub:** [github.com/sahasra289](https://github.com/sahasra289)
-'@ | Set-Content -Path "README.md" -Encoding UTF8
