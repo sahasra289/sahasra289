@@ -100,7 +100,7 @@ Uncomment and customize this section with your own repositories:
   - **Actionable Solutions:** Provides targeted treatment recommendations, disease management steps, and preventive guidance.
   - **Weather-Condition Intelligence:** Incorporates local **weather conditions** (temperature, humidity, rainfall context) to deliver smarter, climate-aware crop advice.
 - **Tech & Concepts:** `Python` • `AI / Machine Learning` • `Computer Vision` • `Database-Driven Training` • `Weather API` • `SQL` • `HTML / CSS / JS`
-- **Repository:** 
+- **Repository:** https://github.com/sahasra289/Early-Crop-Disease-Detection.git 
 
 
 ---
