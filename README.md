@@ -117,6 +117,21 @@ Uncomment and customize this section with your own repositories:
 - **Tech & Concepts:** `IoT` • `Embedded C / Python` • `Sensors & Actuators` • `Control Logic` • `Precision Agriculture` • `Hardware-Software Integration`
 
 ---
+### 4. Sri Rajarajeshwara – Online Saree Catalogue
+
+Developed a real-world saree catalogue website for my own business using **React.js, Vite, and Supabase**. Customers can explore saree collections, search and filter products, view prices and offers, and enquire directly through WhatsApp. Includes an admin dashboard for managing products, images, and offers.
+
+**⚙️ Workflow:**
+- Customers browse sarees through the React website.
+- Product details and images are fetched from Supabase.
+- Customers can enquire about products directly through WhatsApp.
+- The shop owner logs into the admin dashboard to add, edit, hide, or delete products.
+- Updates are stored in Supabase and reflected on the website.
+
+**Tech Stack:** React.js | Vite | JavaScript | Supabase | PostgreSQL | Netlify
+
+- 🌐 **Live Project:** https://srirajarajeshwara.netlify.app/
+- 💻 **GitHub Repository:** [View Source Code](YOUR_GITHUB_REPOSITORY_URL)
 
 ### 🤝 Connect With Me
 
