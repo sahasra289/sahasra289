@@ -131,7 +131,7 @@ Developed a real-world saree catalogue website for my own business using **React
 **Tech Stack:** React.js | Vite | JavaScript | Supabase | PostgreSQL | Netlify
 
 - 🌐 **Live Project:** https://srirajarajeshwara.netlify.app/
-- 💻 **GitHub Repository:** [View Source Code](YOUR_GITHUB_REPOSITORY_URL)
+- 💻 **GitHub Repository:** https://github.com/sahasra289/Sri-Rajarajeshwara-.git
 
 ### 🤝 Connect With Me
 
